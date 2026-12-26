@@ -1,0 +1,11 @@
+services:
+
+  frontend:
+    image: crash25/example-frontend
+    ports:
+      - 5001:5001
+
+  backend:
+    image: crash25/example-backend
+    ports:
+      - 8080:8080
